@@ -13,6 +13,7 @@ Stripe Checkout, and a community marketplace for new and used phones.
 - **Marketplace:** Seller-submitted mobile listings, admin review, private buyer/seller messages
 - **Service requests:** Laptop rental and office setup requests, routed to the admin sales inbox
 
+
 ## Project Structure
 
 ```
