@@ -132,7 +132,6 @@ cd frontend && npm run build      # outputs frontend/dist
 With `NODE_ENV=production`, `backend/server.js` serves `frontend/dist` directly. For a single-service deployment, build the frontend and run the backend as the Node service; configure MongoDB Atlas, `JWT_SECRET`, production Stripe keys, the Stripe webhook endpoint (`https://your-domain/api/payments/webhook`), and `CLIENT_URL` to your HTTPS domain. Uploaded laptop images currently use local disk storage, so configure persistent storage or move uploads to an object store before using a host with ephemeral disks. The domain must point to the deployed service and HTTPS must be enabled by the hosting provider.
 
 ## Notes
-
 - Sample seed entries are demonstration catalog data and share sample laptop photography. Replace them with inventory, accurate condition/battery details, and photographs you have rights to use before accepting orders.
 - The mobile marketplace uses HTTPS image links supplied by sellers; images are not uploaded to the server.
 - Stock is decremented only after payment is confirmed (via the Stripe webhook or the
