@@ -4,7 +4,6 @@ A MERN storefront for inspected refurbished laptops, with customer accounts, adm
 Stripe Checkout, and a community marketplace for new and used phones.
 .
 ## Tech Stack
-
 - **Frontend:** React 18 (Vite), React Router, Tailwind CSS, Axios, react-hot-toast, react-icons
 - **Backend:** Node.js, Express, MongoDB + Mongoose
 - **Auth:** JWT stored in httpOnly cookies (role-based: `user` / `admin`)...
